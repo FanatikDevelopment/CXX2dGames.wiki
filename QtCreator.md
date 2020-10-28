@@ -7,7 +7,7 @@ Open *Qt Creator*
 
 Once Opened go to the tools menu on the top of the screen:
 
-![Qt creator main screen](https://github.com/FanatikDevelopment/CXX2dGames/wiki/qt_tuto_1.png)
+[[https://github.com/FanatikDevelopment/CXX2dGames/resources/qt_tuto_1.png|alt=Qt creator main screen]]
 
 Then select *Options...*, a dialog box will appear:
 
