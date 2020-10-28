@@ -39,7 +39,7 @@ To do so, open the *CMakeList.txt* file in the project root directory.
 
 *Qt Creator* will then ask you to configure the project.
 
-Unselect defaukt the kit if it is not the one you've just created. Then select the clang 12 kit. You can uncheck the boxes related to the build type for *Release*, *Release With Debug Information* and *Release With Minimum Size* or keep it checked but change the *build* directory location to point in a build directory inside the project root directory for each build type you decide to include.
+Unselect the default kit if it is not the one you've just created. Then select the clang 12 kit. You can uncheck the boxes related to the build type for *Release*, *Release With Debug Information* and *Release With Minimum Size* or keep it checked but change the *build* directory location to point in a build directory inside the project root directory for each build type you decide to include.
 
 [[https://github.com/FanatikDevelopment/CXX2dGames/raw/master/resources/qt_tuto_7.png|alt=Qt configure project"]]
 
